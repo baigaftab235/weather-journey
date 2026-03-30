@@ -1,0 +1,447 @@
+{
+  "summary": {
+    "passed": 20,
+    "failed": 0,
+    "total": 20,
+    "success_rate": 100.0
+  },
+  "results": [
+    {
+      "test": "Health Check",
+      "status": "\u2705 PASS",
+      "details": "Status: healthy",
+      "response": {
+        "status": "healthy",
+        "timestamp": "2026-03-30T13:17:25.869405+00:00"
+      },
+      "timestamp": "2026-03-30T13:17:25.889717"
+    },
+    {
+      "test": "Root Endpoint",
+      "status": "\u2705 PASS",
+      "details": "Message: Weather AI Pro API",
+      "response": {
+        "message": "Weather AI Pro API",
+        "version": "1.0.0"
+      },
+      "timestamp": "2026-03-30T13:17:26.052116"
+    },
+    {
+      "test": "Auth Me",
+      "status": "\u2705 PASS",
+      "details": "User: Test User (test.user.1774876624362@example.com)",
+      "response": {
+        "user_id": "test-user-1774876624362",
+        "email": "test.user.1774876624362@example.com",
+        "name": "Test User",
+        "picture": "https://via.placeholder.com/150",
+        "points": 0,
+        "level": "Beginner",
+        "streak": 0,
+        "last_login": "2026-03-30T13:17:04.362000",
+        "created_at": "2026-03-30T13:17:04.362000"
+      },
+      "timestamp": "2026-03-30T13:17:26.204265"
+    },
+    {
+      "test": "Auth Unauthorized",
+      "status": "\u2705 PASS",
+      "details": "Correctly returned 401 for missing token",
+      "response": null,
+      "timestamp": "2026-03-30T13:17:26.346625"
+    },
+    {
+      "test": "Current Weather London",
+      "status": "\u2705 PASS",
+      "details": "London: 11.67\u00b0C, broken clouds",
+      "response": {
+        "city": "London",
+        "country": "GB",
+        "temperature": 11.67,
+        "feels_like": 10.33,
+        "temp_min": 10.86,
+        "temp_max": 12.83,
+        "pressure": 1024,
+        "humidity": 55,
+        "visibility": 10.0,
+        "wind_speed": 5.81,
+        "wind_deg": 12,
+        "clouds": 75,
+        "condition": "Clouds",
+        "description": "broken clouds",
+        "icon": "04d",
+        "sunrise": 1774849240,
+        "sunset": 1774895346,
+        "dt": 1774876232,
+        "timezone": 3600,
+        "lat": 51.5085,
+        "lon": -0.1257
+      },
+      "timestamp": "2026-03-30T13:17:26.640233"
+    },
+    {
+      "test": "Current Weather Tokyo",
+      "status": "\u2705 PASS",
+      "details": "Tokyo: 17.64\u00b0C, moderate rain",
+      "response": {
+        "city": "Tokyo",
+        "country": "JP",
+        "temperature": 17.64,
+        "feels_like": 17.52,
+        "temp_min": 15.92,
+        "temp_max": 18.13,
+        "pressure": 1018,
+        "humidity": 79,
+        "visibility": 10.0,
+        "wind_speed": 7.2,
+        "wind_deg": 200,
+        "clouds": 75,
+        "condition": "Rain",
+        "description": "moderate rain",
+        "icon": "10n",
+        "sunrise": 1774816278,
+        "sunset": 1774861209,
+        "dt": 1774876589,
+        "timezone": 32400,
+        "lat": 35.6895,
+        "lon": 139.6917
+      },
+      "timestamp": "2026-03-30T13:17:26.968198"
+    },
+    {
+      "test": "Current Weather Coordinates",
+      "status": "\u2705 PASS",
+      "details": "Lat: 51.5074, Lon: -0.1278, Temp: 11.71\u00b0C",
+      "response": {
+        "city": "London",
+        "country": "GB",
+        "temperature": 11.71,
+        "feels_like": 10.37,
+        "temp_min": 10.88,
+        "temp_max": 12.84,
+        "pressure": 1024,
+        "humidity": 55,
+        "visibility": 10.0,
+        "wind_speed": 5.66,
+        "wind_deg": 320,
+        "clouds": 75,
+        "condition": "Clouds",
+        "description": "broken clouds",
+        "icon": "04d",
+        "sunrise": 1774849240,
+        "sunset": 1774895346,
+        "dt": 1774876187,
+        "timezone": 3600,
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "timestamp": "2026-03-30T13:17:27.227535"
+    },
+    {
+      "test": "Weather Forecast",
+      "status": "\u2705 PASS",
+      "details": "Got 6 days, first day: 8.25\u00b0C - 11.57\u00b0C",
+      "response": {
+        "daily": [
+          {
+            "dt": 1774828800,
+            "temp_min": 8.25,
+            "temp_max": 11.57,
+            "temp_day": 10.046666666666667,
+            "condition": "Clouds",
+            "description": "broken clouds",
+            "icon": "04d",
+            "humidity": 54,
+            "wind_speed": 6.07,
+            "clouds": 82,
+            "pop": 0
+          },
+          {
+            "dt": 1774915200,
+            "temp_min": 6.85,
+            "temp_max": 14.77,
+            "temp_day": 9.9525,
+            "condition": "Clear",
+            "description": "clear sky",
+            "icon": "01n",
+            "humidity": 75,
+            "wind_speed": 4.04,
+            "clouds": 6,
+            "pop": 0
+          },
+          {
+            "dt": 1775001600,
+            "temp_min": 7.88,
+            "temp_max": 14.75,
+            "temp_day": 11.1,
+            "condition": "Clear",
+            "description": "clear sky",
+            "icon": "01n",
+            "humidity": 82,
+            "wind_speed": 1.12,
+            "clouds": 0,
+            "pop": 0
+          },
+          {
+            "dt": 1775088000,
+            "temp_min": 9.57,
+            "temp_max": 12.97,
+            "temp_day": 10.78625,
+            "condition": "Clouds",
+            "description": "overcast clouds",
+            "icon": "04n",
+            "humidity": 69,
+            "wind_speed": 1.59,
+            "clouds": 100,
+            "pop": 0
+          },
+          {
+            "dt": 1775174400,
+            "temp_min": 8.07,
+            "temp_max": 13.78,
+            "temp_day": 10.379999999999999,
+            "condition": "Clouds",
+            "description": "overcast clouds",
+            "icon": "04n",
+            "humidity": 61,
+            "wind_speed": 2.86,
+            "clouds": 95,
+            "pop": 0
+          },
+          {
+            "dt": 1775260800,
+            "temp_min": 8.79,
+            "temp_max": 14.92,
+            "temp_day": 11.518,
+            "condition": "Clouds",
+            "description": "overcast clouds",
+            "icon": "04n",
+            "humidity": 77,
+            "wind_speed": 5.48,
+            "clouds": 100,
+            "pop": 0
+          }
+        ]
+      },
+      "timestamp": "2026-03-30T13:17:27.656989"
+    },
+    {
+      "test": "Hourly Forecast",
+      "status": "\u2705 PASS",
+      "details": "Got 8 hours, first hour: 11.57\u00b0C",
+      "response": {
+        "hourly": [
+          {
+            "dt": 1774882800,
+            "temp": 11.57,
+            "feels_like": 10.19,
+            "condition": "Clouds",
+            "description": "broken clouds",
+            "icon": "04d",
+            "humidity": 54,
+            "wind_speed": 6.07,
+            "pop": 0
+          },
+          {
+            "dt": 1774893600,
+            "temp": 10.32,
+            "feels_like": 8.87,
+            "condition": "Clouds",
+            "description": "broken clouds",
+            "icon": "04d",
+            "humidity": 56,
+            "wind_speed": 5.66,
+            "pop": 0
+          },
+          {
+            "dt": 1774904400,
+            "temp": 8.25,
+            "feels_like": 5.6,
+            "condition": "Clear",
+            "description": "clear sky",
+            "icon": "01n",
+            "humidity": 67,
+            "wind_speed": 4.54,
+            "pop": 0
+          },
+          {
+            "dt": 1774915200,
+            "temp": 7.42,
+            "feels_like": 4.81,
+            "condition": "Clear",
+            "description": "clear sky",
+            "icon": "01n",
+            "humidity": 75,
+            "wind_speed": 4.04,
+            "pop": 0
+          },
+          {
+            "dt": 1774926000,
+            "temp": 6.85,
+            "feels_like": 4.91,
+            "condition": "Clouds",
+            "description": "few clouds",
+            "icon": "02n",
+            "humidity": 84,
+            "wind_speed": 2.74,
+            "pop": 0
+          },
+          {
+            "dt": 1774936800,
+            "temp": 6.92,
+            "feels_like": 5.2,
+            "condition": "Clouds",
+            "description": "broken clouds",
+            "icon": "04d",
+            "humidity": 81,
+            "wind_speed": 2.47,
+            "pop": 0
+          },
+          {
+            "dt": 1774947600,
+            "temp": 8.25,
+            "feels_like": 7.01,
+            "condition": "Rain",
+            "description": "light rain",
+            "icon": "10d",
+            "humidity": 82,
+            "wind_speed": 2.17,
+            "pop": 20.0
+          },
+          {
+            "dt": 1774958400,
+            "temp": 11.47,
+            "feels_like": 10.79,
+            "condition": "Clouds",
+            "description": "overcast clouds",
+            "icon": "04d",
+            "humidity": 81,
+            "wind_speed": 3.61,
+            "pop": 0
+          }
+        ]
+      },
+      "timestamp": "2026-03-30T13:17:28.051363"
+    },
+    {
+      "test": "Air Quality",
+      "status": "\u2705 PASS",
+      "details": "AQI: 3 (Moderate)",
+      "response": {
+        "aqi": 3,
+        "label": "Moderate",
+        "color": "#ff7e00",
+        "components": {
+          "co": 136.49,
+          "no": 0.48,
+          "no2": 4.21,
+          "o3": 104.83,
+          "so2": 2.52,
+          "pm2_5": 3.01,
+          "pm10": 10.54,
+          "nh3": 1.47
+        }
+      },
+      "timestamp": "2026-03-30T13:17:28.290094"
+    },
+    {
+      "test": "User Profile",
+      "status": "\u2705 PASS",
+      "details": "Points: 0, Level: Beginner",
+      "response": {
+        "user_id": "test-user-1774876624362",
+        "email": "test.user.1774876624362@example.com",
+        "name": "Test User",
+        "picture": "https://via.placeholder.com/150",
+        "points": 0,
+        "level": "Beginner",
+        "streak": 0,
+        "last_login": "2026-03-30T13:17:04.362000",
+        "created_at": "2026-03-30T13:17:04.362000"
+      },
+      "timestamp": "2026-03-30T13:17:28.463269"
+    },
+    {
+      "test": "Add Points",
+      "status": "\u2705 PASS",
+      "details": "New points: 25, Level: Beginner",
+      "response": {
+        "points": 25,
+        "level": "Beginner"
+      },
+      "timestamp": "2026-03-30T13:17:28.566617"
+    },
+    {
+      "test": "Chatbot Rain Question",
+      "status": "\u2705 PASS",
+      "details": "Response: I can tell you, but I need your location (city or ZIP) and when you mean by \u201ctoday\u201d (morning/afterno...",
+      "response": {
+        "response": "I can tell you, but I need your location (city or ZIP) and when you mean by \u201ctoday\u201d (morning/afternoon/evening). Share that and I\u2019ll also suggest what to wear and a good activity plan.",
+        "timestamp": "2026-03-30T13:17:30.278138+00:00"
+      },
+      "timestamp": "2026-03-30T13:17:30.296354"
+    },
+    {
+      "test": "Chatbot Outfit Question",
+      "status": "\u2705 PASS",
+      "details": "Response: Tell me your city (or share your location) and today\u2019s temperature/conditions, and I\u2019ll suggest the ...",
+      "response": {
+        "response": "Tell me your city (or share your location) and today\u2019s temperature/conditions, and I\u2019ll suggest the perfect outfit. If you\u2019re not sure, a safe go-to is light layers (t-shirt + light jacket) and comfy shoes, with a small umbrella just in case.",
+        "timestamp": "2026-03-30T13:17:32.214510+00:00"
+      },
+      "timestamp": "2026-03-30T13:17:32.232219"
+    },
+    {
+      "test": "Chatbot Outdoor Question",
+      "status": "\u2705 PASS",
+      "details": "Response: It depends on your local weather right now\u2014tell me your city (or share the temp and conditions) and ...",
+      "response": {
+        "response": "It depends on your local weather right now\u2014tell me your city (or share the temp and conditions) and I\u2019ll guide you. In general: if it\u2019s clear or just cloudy, it\u2019s a great time for a walk; if there\u2019s thunder/lightning, strong winds, or poor air quality, it\u2019s safer to stay indoors.",
+        "timestamp": "2026-03-30T13:17:34.322257+00:00"
+      },
+      "timestamp": "2026-03-30T13:17:34.341687"
+    },
+    {
+      "test": "Get Saved Locations",
+      "status": "\u2705 PASS",
+      "details": "Found 0 saved locations",
+      "response": [],
+      "timestamp": "2026-03-30T13:17:34.453572"
+    },
+    {
+      "test": "Save Location",
+      "status": "\u2705 PASS",
+      "details": "Saved Paris: Location saved successfully",
+      "response": {
+        "message": "Location saved successfully"
+      },
+      "timestamp": "2026-03-30T13:17:34.559862"
+    },
+    {
+      "test": "Delete Location",
+      "status": "\u2705 PASS",
+      "details": "Deleted Paris: Location deleted successfully",
+      "response": {
+        "message": "Location deleted successfully"
+      },
+      "timestamp": "2026-03-30T13:17:34.666850"
+    },
+    {
+      "test": "Weather Error Handling",
+      "status": "\u2705 PASS",
+      "details": "Correctly handled invalid city",
+      "response": null,
+      "timestamp": "2026-03-30T13:17:35.037641"
+    },
+    {
+      "test": "Auth Logout",
+      "status": "\u2705 PASS",
+      "details": "Message: Logged out successfully",
+      "response": {
+        "message": "Logged out successfully"
+      },
+      "timestamp": "2026-03-30T13:17:35.187319"
+    }
+  ],
+  "timestamp": "2026-03-30T13:17:35.188352"
+}
